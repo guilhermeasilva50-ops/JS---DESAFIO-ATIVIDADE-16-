@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simuladores de Física</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Simuladores de Cálculos Físicos</h1>
+
+
+    <section>
+        <h2>1. Velocidade Média</h2>
+        <label>Deslocamento (km): <input type="number" id="deslocamento"></label>
+        <label>Tempo (h): <input type="number" id="tempo"></label>
+        <button onclick="calcularVelocidade()">Calcular</button>
+        <p id="resultadoVelocidade"></p>
+    </section>
+
+
+    <section>
+        <h2>2. Força Resultante (Segunda Lei de Newton)</h2>
+        <label>Massa (kg): <input type="number" id="massa"></label>
+        <label>Aceleração (m/s²): <input type="number" id="aceleracao"></label>
+        <button onclick="calcularForca()">Calcular</button>
+        <p id="resultadoForca"></p>
+    </section>
+
+
+    <section>
+        <h2>3. Energia Cinética</h2>
+        <label>Massa (kg): <input type="number" id="massaEc"></label>
+        <label>Velocidade (m/s): <input type="number" id="velocidadeEc"></label>
+        <button onclick="calcularEnergia()">Calcular</button>
+        <p id="resultadoEnergia"></p>
+    </section>
+
+
+    <section>
+        <h2>4. Potência Mecânica</h2>
+        <label>Energia (J): <input type="number" id="energia"></label>
+        <label>Tempo (s): <input type="number" id="tempoPotencia"></label>
+        <button onclick="calcularPotencia()">Calcular</button>
+        <p id="resultadoPotencia"></p>
+    </section>
+
+
+    <section>
+        <h2>5. Pressão</h2>
+        <label>Força (N): <input type="number" id="forca"></label>
+        <label>Área (m²): <input type="number" id="area"></label>
+        <button onclick="calcularPressao()">Calcular</button>
+        <p id="resultadoPressao"></p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
